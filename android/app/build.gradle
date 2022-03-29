@@ -70,3 +70,7 @@ dependencies {
     implementation 'com.facebook.android:audience-network-sdk:6.1.0'
 }
 apply plugin: 'com.google.gms.google-services'
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
